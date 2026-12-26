@@ -41,7 +41,7 @@ jobs:
       fail-fast: false
       matrix:
         ruby-version:
-          ["3.3", "3.4", "head", "truffleruby", "truffleruby-head"]
+          ["3.3", "3.4", "4.1", "head", "truffleruby", "truffleruby-head"]
     steps:
       - uses: actions/checkout@v3
       - name: Set up Ruby
